@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "standard-librarian.omalink",
+  "name": "OmaLink",
+  "version": "1.0.0",
+  "author": "standard-librarian",
+  "license": "MIT",
+  "description": "macOS Continuity & Phone Bridge for Omarchy (Android & iPhone) — drag-to-bar file sharing, inline notification replies, clipboard sync, Find My Phone, and SFTP browsing.",
+  "kinds": [
+    "bar-widget",
+    "service"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "barWidget": "BarWidget.qml",
+    "service": "Service.qml"
+  },
+  "barWidget": {
+    "displayName": "OmaLink",
+    "description": "Phone continuity bridge for Android and iPhone via KDE Connect and Valent with drag-to-bar file drop, clipboard sync, and inline replies.",
+    "category": "Devices",
+    "aliases": [
+      "omalink",
+      "phone",
+      "kdeconnect",
+      "valent",
+      "continuity"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "showBatteryPercent": true,
+      "autoSyncClipboard": true,
+      "showNotifications": true
+    },
+    "schema": [
+      {
+        "key": "showBatteryPercent",
+        "type": "boolean",
+        "label": "Show battery percentage in bar",
+        "defaultValue": true,
+        "description": "Display the connected phone's battery percentage next to the bar icon."
+      },
+      {
+        "key": "autoSyncClipboard",
+        "type": "boolean",
+        "label": "Auto-sync clipboard with phone",
+        "defaultValue": true,
+        "description": "Allow automatic bidirectional clipboard syncing when supported by KDE Connect or Valent."
+      },
+      {
+        "key": "showNotifications",
+        "type": "boolean",
+        "label": "Show live phone notifications",
+        "defaultValue": true,
+        "description": "Show unread notification badge on the bar and the live notification feed with inline quick-reply inside the panel."
+      }
+    ]
+  }
+}
